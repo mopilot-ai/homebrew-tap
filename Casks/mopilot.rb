@@ -2,9 +2,9 @@
 cask "mopilot" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.147"
-  sha256 arm:   "247e1ed70ac3f0a2cd3fc44fab0f107e0fe10b1b73150165e6f22a246ea1c241",
-         intel: "a8ea53c43ca58a7f2c9a783dad1fbc953cc1bad293d5d452dc3ad23ed23deb1c"
+  version "0.4.148"
+  sha256 arm:   "814ff224477f5157a5a8e3cf0a31c1867851c62daef084273dde7edcebc4f241",
+         intel: "b418b8cdb80d4da557cccc533fe9d28cb65b55c9017b37b6e638d1f26e4272cc"
 
   url "https://github.com/mopilot-ai/mopilot-code-release/releases/download/v#{version}/MoPilot-#{version}-#{arch}.zip",
       verified: "github.com/mopilot-ai/mopilot-code-release/"
